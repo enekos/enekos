@@ -2,15 +2,15 @@ kaixo.
 
 ---
 
-**sutegi** — *the forge.* a rust web framework built on the standard library alone. one small binary, and every app it serves can be driven by an agent.
+**sutegi** - a rust web framework built on the standard library alone. one small binary, and every app it serves can be driven by an agent.
 
-**zin** — *a solemn promise.* write behavior once, in words; prove it holds in every reachable state; then let it test your code.
+**zin** - write behavior once, in words; prove it holds in every reachable state; then let it test your code.
 
-**osagai** — *the component.* a svelte 5 kit with zero dependencies, themed by css variables, light and dark.
+**osagai** - a svelte 5 kit with zero dependencies, themed by css variables, light and dark.
 
-**affected** — which typescript entry points does this diff reach? a rust import graph over both sides of a git diff, for ci, test selection and monorepos.
+**affected** - which typescript entry points does this diff reach? a rust import graph over both sides of a git diff, for ci, test selection and monorepos.
 
-**thinking-os-core** — the engine of an llm-kept knowledge graph that remembers this work. written by the machine, curated by the human.
+**thinking-os-core** - the engine of an llm-kept knowledge graph that remembers this work. written by the machine, curated by the human.
 
 ---
 
