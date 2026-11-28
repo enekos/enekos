@@ -1,7 +1,7 @@
 ## Hi, kaixo, hola
 Rust and TS developer
 
-- Sutegi - Rust web framework
+- [Sutegi](https://github.com/enekos/sutegi) - Rust web framework
 - Zin - formal verification language
 - Osagai - Svelte UI component library
 - thinking-os-core - LLM knowledge graph
