@@ -8,6 +8,8 @@ Currently active projects
 - [Osagai](https://github.com/enekos/osagai) - Svelte UI component library
 - [thinking-os-core](https://github.com/enekos/thinking-os-core) - LLM knowledge graph
 
+- [My profile in npmjs.com](https://www.npmjs.com/~enekos)
+- [My profile in crates.io](https://crates.io/users/enekos?sort=downloads)
 <!--
 **enekos/enekos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
