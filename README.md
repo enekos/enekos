@@ -6,13 +6,13 @@ I'm Eneko, based in Barcelona, Rust+TypeScript developer, LLM enthusiast.
 
 **sutegi** - a rust web framework built on the standard library alone. one small binary, and every app it serves can be driven by an agent.
 
-**zin** - write behavior once, in words; prove it holds in every reachable state; then let it test your code.
+**zin** - formal verification language: write behavior once, in words; prove it holds in every reachable state; then let it test your code.
 
-**osagai** - a svelte 5 kit with zero dependencies, themed by css variables, light and dark.
+**osagai** - a svelte 5 UI kit with zero dependencies, themed by css variables, light and dark.
 
 **affected** - which typescript entry points does this diff reach? a rust import graph over both sides of a git diff, for ci, test selection and monorepos.
 
-**thinking-os-core** - the engine of an llm-kept knowledge graph that remembers this work. written by the machine, curated by the human.
+**thinking-os-core** - the engine of an llm-kept knowledge graph that remembers your work. written by the machine, curated by the human.
 
 ---
 
