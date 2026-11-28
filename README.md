@@ -1,7 +1,8 @@
 kaixo.
 
 I'm Eneko, based in Barcelona, Rust+TypeScript developer, LLM enthusiast.
----
+
+
 
 **sutegi** - a rust web framework built on the standard library alone. one small binary, and every app it serves can be driven by an agent.
 
