@@ -16,4 +16,4 @@ I'm Eneko, based in Barcelona, Rust+TypeScript developer, LLM enthusiast.
 
 ---
 
-[npm](https://www.npmjs.com/~enekos) · [crates.io](https://crates.io/users/enekos)
+[npm](https://www.npmjs.com/~enekos) · [crates.io](https://crates.io/users/enekos?sort=downloads)
